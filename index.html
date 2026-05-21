@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BITSAT Prep Dashboard | Premium Study OS for BITSAT Aspirants</title>
+    <meta
+      name="description"
+      content="A premium, minimal BITSAT Preparation Dashboard for students and parents. Track consistency, chapter mastery, revision cycles, and mock-test performance."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <div class="grid-overlay"></div>
+
+    <header class="site-header container">
+      <a class="brand" href="#top">BITSAT Prep Dashboard</a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#results">Results</a>
+        <a href="#syllabus">Syllabus</a>
+        <a href="#faq">FAQs</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero container section">
+        <div class="hero-copy">
+          <p class="eyebrow">Premium minimal workflow • built for students + parents</p>
+          <h1>
+            The <span>BITSAT Preparation Dashboard</span> that turns effort into visible,
+            measurable progress.
+          </h1>
+          <p class="hero-subtext">
+            Get complete control of your study cycle with clean planning, chapter-level
+            weakness tracking, revision loops, and mock analytics.
+          </p>
+
+          <div class="hero-cta-row">
+            <a
+              class="btn btn-primary"
+              id="startNowBtn"
+              href="https://accounts.google.com/signup/v2/webcreateaccount"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Start Now with Gmail</a
+            >
+            <button class="btn btn-ghost" type="button" id="completeSignupBtn">
+              I completed Gmail signup
+            </button>
+          </div>
+
+          <form class="lead-card glass" id="leadForm" novalidate>
+            <div class="lead-card-top">
+              <h2>Unlock your free BITSAT Tracker</h2>
+              <p>
+                Save your email, confirm Gmail signup, and instantly unlock the
+                download button.
+              </p>
+            </div>
+
+            <label for="emailInput" class="sr-only">Email address</label>
+            <div class="lead-input-row">
+              <input
+                id="emailInput"
+                name="email"
+                type="email"
+                required
+                placeholder="Enter your best email"
+                autocomplete="email"
+              />
+              <button type="submit" class="btn btn-primary">Save Email</button>
+            </div>
+
+            <div class="step-row" aria-label="Onboarding progress">
+              <span class="step" id="stepEmail">1. Save email</span>
+              <span class="step" id="stepGmail">2. Confirm Gmail signup</span>
+              <span class="step" id="stepDownload">3. Download tracker</span>
+            </div>
+
+            <p id="formMessage" class="form-message" aria-live="polite"></p>
+
+            <a
+              id="downloadBtn"
+              class="btn btn-download hidden"
+              href="assets/bitsat-prep-tracker.csv"
+              download
+              >Download BITSAT Prep Tracker</a
+            >
+          </form>
+        </div>
+
+        <aside class="dashboard-preview glass" aria-label="dashboard preview">
+          <div class="preview-head">
+            <p>Today’s execution</p>
+            <span>Live</span>
+          </div>
+          <div class="metric-grid">
+            <article>
+              <h3>06:30h</h3>
+              <p>Focused study</p>
+            </article>
+            <article>
+              <h3>86%</h3>
+              <p>Mock accuracy</p>
+            </article>
+            <article>
+              <h3>12/15</h3>
+              <p>Revision done</p>
+            </article>
+            <article>
+              <h3>+19</h3>
+              <p>Weekly score gain</p>
+            </article>
+          </div>
+          <div class="progress-wrap">
+            <p>Consistency streak</p>
+            <div class="progress-track"><div class="progress-fill"></div></div>
+            <small>28 days of continuous prep</small>
+          </div>
+        </aside>
+      </section>
+
+      <section class="container section" id="results">
+        <div class="section-head">
+          <p class="eyebrow">Results</p>
+          <h2>Built to maximize score outcomes without burning out.</h2>
+        </div>
+        <div class="results-grid">
+          <article class="glass result-card">
+            <h3>3.7×</h3>
+            <p>Higher weekly consistency through structured planning.</p>
+          </article>
+          <article class="glass result-card">
+            <h3>47%</h3>
+            <p>Reduction in missed revisions after introducing loops.</p>
+          </article>
+          <article class="glass result-card">
+            <h3>+72</h3>
+            <p>Potential marks gain via topic-priority recommendations.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="features">
+        <div class="section-head">
+          <p class="eyebrow">Features</p>
+          <h2>Everything serious aspirants need in one elegant system.</h2>
+        </div>
+        <div class="features-grid">
+          <article class="glass feature-card">
+            <h3>Daily Command Center</h3>
+            <p>
+              Build high-output days with timed blocks, checklists, and distraction-free
+              priorities.
+            </p>
+          </article>
+          <article class="glass feature-card">
+            <h3>Weakness Heatmap</h3>
+            <p>
+              Instantly spot low-retention topics and allocate smart revision effort.
+            </p>
+          </article>
+          <article class="glass feature-card">
+            <h3>Mock Test Intelligence</h3>
+            <p>
+              Analyze score, speed, and accuracy trends to improve attempt strategy.
+            </p>
+          </article>
+          <article class="glass feature-card">
+            <h3>Parent Progress View</h3>
+            <p>
+              Give parents clear visibility into prep quality and milestone completion.
+            </p>
+          </article>
+          <article class="glass feature-card feature-card-wide">
+            <h3>Premium UI, Zero Clutter</h3>
+            <p>
+              A minimal visual language inspired by modern dashboards keeps focus on
+              execution, not noise.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="syllabus">
+        <div class="section-head">
+          <p class="eyebrow">Syllabus Coverage</p>
+          <h2>Track full BITSAT coverage from first pass to final revision.</h2>
+        </div>
+        <div class="syllabus-grid">
+          <article class="glass syllabus-card">
+            <h3>Physics</h3>
+            <ul>
+              <li>Mechanics + SHM + Waves</li>
+              <li>Electrostatics + Current + Magnetism</li>
+              <li>Optics + Modern Physics</li>
+            </ul>
+          </article>
+          <article class="glass syllabus-card">
+            <h3>Chemistry</h3>
+            <ul>
+              <li>Physical formula board and numericals</li>
+              <li>Organic reaction maps and exception log</li>
+              <li>Inorganic NCERT checkpoint tracker</li>
+            </ul>
+          </article>
+          <article class="glass syllabus-card">
+            <h3>Mathematics</h3>
+            <ul>
+              <li>Algebra + Trigonometry + Coordinate</li>
+              <li>Differential + Integral Calculus</li>
+              <li>Probability + Vectors + 3D</li>
+            </ul>
+          </article>
+          <article class="glass syllabus-card">
+            <h3>English & Logical Reasoning</h3>
+            <ul>
+              <li>Vocabulary + grammar + comprehension</li>
+              <li>Series, analogies, coding-decoding</li>
+              <li>Analytical puzzles and pattern drills</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="container section" id="faq">
+        <div class="section-head">
+          <p class="eyebrow">FAQs</p>
+          <h2>Quick answers before you get started.</h2>
+        </div>
+        <div class="faq-list">
+          <details class="glass" open>
+            <summary>Who is this dashboard for?</summary>
+            <p>
+              BITSAT aspirants who want structure and parents who want transparent,
+              non-intrusive progress visibility.
+            </p>
+          </details>
+          <details class="glass">
+            <summary>How does the download unlock work?</summary>
+            <p>
+              Save your email, complete Gmail signup, then click the confirmation button
+              to unlock the tracker instantly.
+            </p>
+          </details>
+          <details class="glass">
+            <summary>Do I need paid software?</summary>
+            <p>
+              No. You can begin immediately with the included free CSV tracker.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <p>© <span id="year"></span> BITSAT Prep Dashboard · Designed for focused outcomes.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
